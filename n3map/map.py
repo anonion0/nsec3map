@@ -362,7 +362,7 @@ def parse_arguments(argv):
             usage(os.path.basename(argv[0]))
             sys.exit(0)
 
-        elif opt in ('-a' '--auto'):
+        elif opt in ('-a', '--auto'):
             options['zone_type'] = 'auto'
 
         elif opt in ('-n', '--nsec'):
@@ -371,7 +371,7 @@ def parse_arguments(argv):
         elif opt in ('-3', '--nsec3'):
             options['zone_type'] = 'nsec3'
 
-        elif opt in ('--detect-only'):
+        elif opt in ('--detect-only',):
             options['detect_only'] = True
 
         elif opt in ('-4',):
@@ -523,7 +523,7 @@ def parse_arguments(argv):
             except ValueError:
                 invalid_argument(opt, arg)
 
-        elif opt in ('--version'):
+        elif opt in ('--version',):
             version()
             sys.exit(0)
 
